@@ -60,6 +60,7 @@ Use **[VideoInPrompt](https://videoinprompt.com)** to instantly reverse-engineer
 
 ## 🛠️ Tools & Resources
 - **[VideoInPrompt](https://videoinprompt.com)** - The best tool for reverse-engineering videos into text prompts. Paste a URL or upload a file, and it gives you the exact prompt needed to recreate it.
+- **[MiniMax H3 1K prompt index](https://github.com/yangzhou-chaofan/minimax-h3-1000-prompts)** - Curated 1K text-to-video prompt dataset: prompt anatomy, 10 hand-picked reusable prompts, and an H3 vs. peer model comparison.
 - **[Runway Gen-3](https://runwayml.com/)** - Industry-leading generative video model.
 - **[Luma Dream Machine](https://lumalabs.ai/dream-machine)** - Fast, high-quality video generation.
 
